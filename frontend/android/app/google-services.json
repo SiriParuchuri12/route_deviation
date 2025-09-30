@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1066539760388",
+    "project_id": "route-deviation-app",
+    "storage_bucket": "route-deviation-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1066539760388:android:4399f8838eb2cf239c2e51",
+        "android_client_info": {
+          "package_name": "com.example.route_deviation_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDv_7gUxEMxdjE4HiIWs3h6o-3B_3OIjac"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
